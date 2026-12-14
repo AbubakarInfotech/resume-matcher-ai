@@ -1,0 +1,300 @@
+{"candidate_id": "C0001", "city": "Islamabad", "years_exp": 0, "raw_skills": "Python, pandas"}
+{"candidate_id": "C0002", "city": "Multan", "years_exp": 1, "raw_skills": "SQL, dockerized apps, PYTHON, git, natural language processing, excel"}
+{"candidate_id": "C0003", "city": "Rawalpindi", "years_exp": 3, "raw_skills": "Excel, Pandas, Python3, Docker, SQL"}
+{"candidate_id": "C0004", "city": "Peshawar", "years_exp": 10, "raw_skills": "sql, Docker"}
+{"candidate_id": "C0005", "city": "Peshawar", "years_exp": 10, "raw_skills": "python, github, MySQL, fast api"}
+{"candidate_id": "C0006", "city": "Lahore", "years_exp": 4, "raw_skills": "MySQL, python, fastapi"}
+{"candidate_id": "C0007", "city": "Lahore", "years_exp": 10, "raw_skills": "Git, scikit-learn, Machine-Learning, Excel"}
+{"candidate_id": "C0008", "city": "Rawalpindi", "years_exp": 3, "raw_skills": "NLP, FastAPI, Machine-Learning"}
+{"candidate_id": "C0009", "city": "Faisalabad", "years_exp": 0, "raw_skills": "FastAPI, py"}
+{"candidate_id": "C0010", "city": "Quetta", "years_exp": 1, "raw_skills": "Excel, sklearn, FastAPI"}
+{"candidate_id": "C0011", "city": "Rawalpindi", "years_exp": 1, "raw_skills": "ml basics, fast api, Pandas, sklearn"}
+{"candidate_id": "C0012", "city": "Multan", "years_exp": 10, "raw_skills": "github, SQL, py, dockerized apps, excel, NLP"}
+{"candidate_id": "C0013", "city": "Peshawar", "years_exp": 0, "raw_skills": "nlp, pd, PYTHON, sklearn, dockerized apps"}
+{"candidate_id": "C0014", "city": "Lahore", "years_exp": 2, "raw_skills": "dockerized apps, Machine-Learning, github, Python"}
+{"candidate_id": "C0015", "city": "Peshawar", "years_exp": 2, "raw_skills": "Excel, fastapi, Machine-Learning, Git, sql, pandas"}
+{"candidate_id": "C0016", "city": "Lahore", "years_exp": 7, "raw_skills": "python, fast api, postgres sql"}
+{"candidate_id": "C0017", "city": "Multan", "years_exp": 1, "raw_skills": "Machine-Learning, github, Excel"}
+{"candidate_id": "C0018", "city": "Lahore", "years_exp": 3, "raw_skills": "FastAPI, pd, Docker, scikit-learn, git, ML"}
+{"candidate_id": "C0019", "city": "Rawalpindi", "years_exp": 0, "raw_skills": "excel, natural language processing"}
+{"candidate_id": "C0020", "city": "Peshawar", "years_exp": 0, "raw_skills": "python, fastapi"}
+{"candidate_id": "C0021", "city": "Multan", "years_exp": 1, "raw_skills": "fast api, pd, github, postgres sql, nlp, Docker"}
+{"candidate_id": "C0022", "city": "Multan", "years_exp": 5, "raw_skills": "MySQL, Docker"}
+{"candidate_id": "C0023", "city": "Lahore", "years_exp": 1, "raw_skills": "postgres sql, Python3"}
+{"candidate_id": "C0024", "city": "Faisalabad", "years_exp": 5, "raw_skills": "fastapi, NLP, git"}
+{"candidate_id": "C0025", "city": "Karachi", "years_exp": 0, "raw_skills": "sql, github, Excel"}
+{"candidate_id": "C0026", "city": "Karachi", "years_exp": 1, "raw_skills": "ml basics, docker, Git"}
+{"candidate_id": "C0027", "city": "Quetta", "years_exp": 1, "raw_skills": "Python3, Docker, pd, natural language processing, fast api"}
+{"candidate_id": "C0028", "city": "Karachi", "years_exp": 3, "raw_skills": "pd, fast api, PYTHON"}
+{"candidate_id": "C0029", "city": "Islamabad", "years_exp": 0, "raw_skills": "PYTHON, github"}
+{"candidate_id": "C0030", "city": "Karachi", "years_exp": 10, "raw_skills": "postgres sql, machine learning, Excel, pandas, PYTHON, github"}
+{"candidate_id": "C0031", "city": "Rawalpindi", "years_exp": 3, "raw_skills": "Docker, NLP"}
+{"candidate_id": "C0032", "city": "Quetta", "years_exp": 3, "raw_skills": "pd, dockerized apps, Machine-Learning"}
+{"candidate_id": "C0033", "city": "Lahore", "years_exp": 0, "raw_skills": "PYTHON, github"}
+{"candidate_id": "C0034", "city": "Faisalabad", "years_exp": 10, "raw_skills": "fastapi, NLP, Pandas, SQL, ml basics, PYTHON"}
+{"candidate_id": "C0035", "city": "Faisalabad", "years_exp": 2, "raw_skills": "Python3, nlp, pandas, Scikit Learn, Excel, SQL"}
+{"candidate_id": "C0036", "city": "Faisalabad", "years_exp": 0, "raw_skills": "fast api, sklearn, MS Excel, nlp, docker, ml basics"}
+{"candidate_id": "C0037", "city": "Islamabad", "years_exp": 5, "raw_skills": "Scikit Learn, Machine-Learning"}
+{"candidate_id": "C0038", "city": "Multan", "years_exp": 1, "raw_skills": "dockerized apps, nlp, Python3, github, Excel, SQL"}
+{"candidate_id": "C0039", "city": "Rawalpindi", "years_exp": 1, "raw_skills": "pandas, sklearn"}
+{"candidate_id": "C0040", "city": "Islamabad", "years_exp": 1, "raw_skills": "sklearn, natural language processing"}
+{"candidate_id": "C0041", "city": "Multan", "years_exp": 1, "raw_skills": "ML, dockerized apps, Python3"}
+{"candidate_id": "C0042", "city": "Quetta", "years_exp": 3, "raw_skills": "machine learning, postgres sql, docker, git"}
+{"candidate_id": "C0043", "city": "Lahore", "years_exp": 2, "raw_skills": "fastapi, MS Excel, Python3, sklearn"}
+{"candidate_id": "C0044", "city": "Faisalabad", "years_exp": 0, "raw_skills": "nlp, Docker, scikit-learn, PYTHON"}
+{"candidate_id": "C0045", "city": "Peshawar", "years_exp": 4, "raw_skills": "MS Excel, dockerized apps"}
+{"candidate_id": "C0046", "city": "Peshawar", "years_exp": 4, "raw_skills": "nlp, postgres sql, docker, pd, Excel, ML"}
+{"candidate_id": "C0047", "city": "Faisalabad", "years_exp": 7, "raw_skills": "Scikit Learn, excel"}
+{"candidate_id": "C0048", "city": "Multan", "years_exp": 4, "raw_skills": "Docker, Scikit Learn, excel, nlp"}
+{"candidate_id": "C0049", "city": "Faisalabad", "years_exp": 1, "raw_skills": "Excel, pandas, Docker"}
+{"candidate_id": "C0050", "city": "Islamabad", "years_exp": 0, "raw_skills": "Excel, scikit-learn, github, FastAPI, dockerized apps"}
+{"candidate_id": "C0051", "city": "Rawalpindi", "years_exp": 1, "raw_skills": "nlp, Scikit Learn, MySQL, docker"}
+{"candidate_id": "C0052", "city": "Lahore", "years_exp": 5, "raw_skills": "py, fast api"}
+{"candidate_id": "C0053", "city": "Lahore", "years_exp": 4, "raw_skills": "excel, fastapi, dockerized apps, natural language processing, git"}
+{"candidate_id": "C0054", "city": "Lahore", "years_exp": 5, "raw_skills": "machine learning, natural language processing, git"}
+{"candidate_id": "C0055", "city": "Multan", "years_exp": 7, "raw_skills": "Git, natural language processing, Scikit Learn"}
+{"candidate_id": "C0056", "city": "Faisalabad", "years_exp": 5, "raw_skills": "Machine-Learning, github, NLP, Excel, SQL"}
+{"candidate_id": "C0057", "city": "Peshawar", "years_exp": 7, "raw_skills": "Pandas, FastAPI"}
+{"candidate_id": "C0058", "city": "Islamabad", "years_exp": 1, "raw_skills": "ML, MS Excel"}
+{"candidate_id": "C0059", "city": "Quetta", "years_exp": 4, "raw_skills": "Docker, Excel"}
+{"candidate_id": "C0060", "city": "Karachi", "years_exp": 10, "raw_skills": "FastAPI, dockerized apps"}
+{"candidate_id": "C0061", "city": "Rawalpindi", "years_exp": 2, "raw_skills": "Git, PYTHON, Scikit Learn, ML, FastAPI"}
+{"candidate_id": "C0062", "city": "Islamabad", "years_exp": 10, "raw_skills": "github, py, dockerized apps, ML, sklearn"}
+{"candidate_id": "C0063", "city": "Peshawar", "years_exp": 1, "raw_skills": "Python, Docker, excel, git, sklearn, FastAPI"}
+{"candidate_id": "C0064", "city": "Karachi", "years_exp": 3, "raw_skills": "sklearn, excel, Docker, machine learning, fast api"}
+{"candidate_id": "C0065", "city": "Islamabad", "years_exp": 1, "raw_skills": "SQL, Python, nlp"}
+{"candidate_id": "C0066", "city": "Islamabad", "years_exp": 10, "raw_skills": "Git, MySQL, FastAPI"}
+{"candidate_id": "C0067", "city": "Rawalpindi", "years_exp": 0, "raw_skills": "MySQL, ml basics, Pandas, Python, git, dockerized apps"}
+{"candidate_id": "C0068", "city": "Peshawar", "years_exp": 0, "raw_skills": "Excel, postgres sql, Python3, machine learning"}
+{"candidate_id": "C0069", "city": "Faisalabad", "years_exp": 10, "raw_skills": "Git, SQL, Docker, ML, Scikit Learn"}
+{"candidate_id": "C0070", "city": "Rawalpindi", "years_exp": 5, "raw_skills": "Git, MS Excel, docker, nlp, sklearn, Pandas"}
+{"candidate_id": "C0071", "city": "Faisalabad", "years_exp": 10, "raw_skills": "excel, Docker, scikit-learn, Python3, FastAPI, Machine-Learning"}
+{"candidate_id": "C0072", "city": "Rawalpindi", "years_exp": 5, "raw_skills": "nlp, py, FastAPI, Excel"}
+{"candidate_id": "C0073", "city": "Peshawar", "years_exp": 4, "raw_skills": "Git, Python, MySQL, Machine-Learning, MS Excel"}
+{"candidate_id": "C0074", "city": "Islamabad", "years_exp": 1, "raw_skills": "scikit-learn, excel, github, ML, Docker, nlp"}
+{"candidate_id": "C0075", "city": "Rawalpindi", "years_exp": 3, "raw_skills": "git, pandas, NLP"}
+{"candidate_id": "C0076", "city": "Faisalabad", "years_exp": 1, "raw_skills": "Pandas, python, machine learning"}
+{"candidate_id": "C0077", "city": "Quetta", "years_exp": 0, "raw_skills": "postgres sql, Python3, pandas, fastapi, Docker"}
+{"candidate_id": "C0078", "city": "Karachi", "years_exp": 1, "raw_skills": "docker, github"}
+{"candidate_id": "C0079", "city": "Multan", "years_exp": 10, "raw_skills": "excel, pandas, T-SQL"}
+{"candidate_id": "C0080", "city": "Lahore", "years_exp": 1, "raw_skills": "Excel, FastAPI, Docker, natural language processing, github, machine learning"}
+{"candidate_id": "C0081", "city": "Islamabad", "years_exp": 0, "raw_skills": "pandas, SQL, machine learning"}
+{"candidate_id": "C0082", "city": "Rawalpindi", "years_exp": 2, "raw_skills": "Git, Excel, Pandas, py, sql"}
+{"candidate_id": "C0083", "city": "Faisalabad", "years_exp": 5, "raw_skills": "FastAPI, docker, sql, pandas, git, sklearn"}
+{"candidate_id": "C0084", "city": "Faisalabad", "years_exp": 7, "raw_skills": "github, Pandas"}
+{"candidate_id": "C0085", "city": "Rawalpindi", "years_exp": 10, "raw_skills": "github, MS Excel, T-SQL, Pandas, python, fastapi"}
+{"candidate_id": "C0086", "city": "Multan", "years_exp": 5, "raw_skills": "PYTHON, pd, MS Excel, Docker, SQL, fast api"}
+{"candidate_id": "C0087", "city": "Peshawar", "years_exp": 0, "raw_skills": "Git, sklearn"}
+{"candidate_id": "C0088", "city": "Karachi", "years_exp": 5, "raw_skills": "sklearn, dockerized apps, Git"}
+{"candidate_id": "C0089", "city": "Multan", "years_exp": 7, "raw_skills": "sklearn, pandas"}
+{"candidate_id": "C0090", "city": "Rawalpindi", "years_exp": 7, "raw_skills": "NLP, git"}
+{"candidate_id": "C0091", "city": "Islamabad", "years_exp": 2, "raw_skills": "excel, git, NLP, dockerized apps"}
+{"candidate_id": "C0092", "city": "Multan", "years_exp": 0, "raw_skills": "git, SQL, Python3, Scikit Learn, pandas"}
+{"candidate_id": "C0093", "city": "Faisalabad", "years_exp": 7, "raw_skills": "SQL, Git, Excel"}
+{"candidate_id": "C0094", "city": "Rawalpindi", "years_exp": 10, "raw_skills": "Docker, github, nlp, postgres sql"}
+{"candidate_id": "C0095", "city": "Quetta", "years_exp": 1, "raw_skills": "Machine-Learning, sql, Pandas, dockerized apps, FastAPI, Excel"}
+{"candidate_id": "C0096", "city": "Rawalpindi", "years_exp": 10, "raw_skills": "natural language processing, Git, sklearn, Machine-Learning, pandas"}
+{"candidate_id": "C0097", "city": "Islamabad", "years_exp": 5, "raw_skills": "FastAPI, dockerized apps, py, ml basics, Scikit Learn"}
+{"candidate_id": "C0098", "city": "Quetta", "years_exp": 0, "raw_skills": "Machine-Learning, nlp"}
+{"candidate_id": "C0099", "city": "Lahore", "years_exp": 3, "raw_skills": "git, py, Machine-Learning, FastAPI, Scikit Learn, postgres sql"}
+{"candidate_id": "C0100", "city": "Rawalpindi", "years_exp": 0, "raw_skills": "dockerized apps, scikit-learn, git, Excel, pd, Python3"}
+{"candidate_id": "C0101", "city": "Faisalabad", "years_exp": 3, "raw_skills": "MySQL, excel, git, NLP, scikit-learn"}
+{"candidate_id": "C0102", "city": "Lahore", "years_exp": 10, "raw_skills": "Docker, ML, fastapi, pandas"}
+{"candidate_id": "C0103", "city": "Faisalabad", "years_exp": 0, "raw_skills": "excel, FastAPI, github, Pandas, postgres sql"}
+{"candidate_id": "C0104", "city": "Faisalabad", "years_exp": 5, "raw_skills": "Pandas, natural language processing, Machine-Learning, py, fast api"}
+{"candidate_id": "C0105", "city": "Faisalabad", "years_exp": 2, "raw_skills": "fastapi, Docker, github, Python3"}
+{"candidate_id": "C0106", "city": "Karachi", "years_exp": 10, "raw_skills": "docker, pd"}
+{"candidate_id": "C0107", "city": "Lahore", "years_exp": 0, "raw_skills": "pandas, fast api, sklearn, SQL, github"}
+{"candidate_id": "C0108", "city": "Multan", "years_exp": 1, "raw_skills": "git, python, sklearn, MS Excel"}
+{"candidate_id": "C0109", "city": "Quetta", "years_exp": 2, "raw_skills": "Machine-Learning, nlp, sklearn"}
+{"candidate_id": "C0110", "city": "Multan", "years_exp": 7, "raw_skills": "SQL, github, Excel, natural language processing"}
+{"candidate_id": "C0111", "city": "Faisalabad", "years_exp": 10, "raw_skills": "T-SQL, docker, py, Machine-Learning"}
+{"candidate_id": "C0112", "city": "Lahore", "years_exp": 5, "raw_skills": "Scikit Learn, T-SQL, FastAPI, github, Python"}
+{"candidate_id": "C0113", "city": "Lahore", "years_exp": 1, "raw_skills": "docker, MySQL, ml basics, python"}
+{"candidate_id": "C0114", "city": "Lahore", "years_exp": 5, "raw_skills": "ml basics, dockerized apps, github, Excel, scikit-learn, Pandas"}
+{"candidate_id": "C0115", "city": "Peshawar", "years_exp": 0, "raw_skills": "Docker, Pandas, Python, sklearn, machine learning, MySQL"}
+{"candidate_id": "C0116", "city": "Karachi", "years_exp": 0, "raw_skills": "pandas, fast api, SQL, dockerized apps, natural language processing"}
+{"candidate_id": "C0117", "city": "Rawalpindi", "years_exp": 3, "raw_skills": "fast api, ML, Excel, Python"}
+{"candidate_id": "C0118", "city": "Faisalabad", "years_exp": 1, "raw_skills": "excel, Python, pd"}
+{"candidate_id": "C0119", "city": "Rawalpindi", "years_exp": 10, "raw_skills": "python, Machine-Learning"}
+{"candidate_id": "C0120", "city": "Lahore", "years_exp": 5, "raw_skills": "Python, ml basics, pd, excel"}
+{"candidate_id": "C0121", "city": "Faisalabad", "years_exp": 5, "raw_skills": "scikit-learn, natural language processing, sql, fast api, pd"}
+{"candidate_id": "C0122", "city": "Lahore", "years_exp": 5, "raw_skills": "py, Git"}
+{"candidate_id": "C0123", "city": "Peshawar", "years_exp": 4, "raw_skills": "sql, excel, sklearn, pd, natural language processing"}
+{"candidate_id": "C0124", "city": "Rawalpindi", "years_exp": 4, "raw_skills": "nlp, pd, git, Excel, dockerized apps, fast api"}
+{"candidate_id": "C0125", "city": "Multan", "years_exp": 3, "raw_skills": "FastAPI, Docker, Scikit Learn, nlp, MS Excel"}
+{"candidate_id": "C0126", "city": "Lahore", "years_exp": 3, "raw_skills": "scikit-learn, machine learning, git, py"}
+{"candidate_id": "C0127", "city": "Peshawar", "years_exp": 4, "raw_skills": "natural language processing, python, sklearn"}
+{"candidate_id": "C0128", "city": "Rawalpindi", "years_exp": 1, "raw_skills": "Pandas, excel"}
+{"candidate_id": "C0129", "city": "Multan", "years_exp": 7, "raw_skills": "FastAPI, sql, sklearn, dockerized apps, pandas"}
+{"candidate_id": "C0130", "city": "Peshawar", "years_exp": 0, "raw_skills": "excel, nlp, Python3, pd, sklearn, Machine-Learning"}
+{"candidate_id": "C0131", "city": "Lahore", "years_exp": 7, "raw_skills": "ML, dockerized apps, sql"}
+{"candidate_id": "C0132", "city": "Faisalabad", "years_exp": 3, "raw_skills": "Docker, excel, Git"}
+{"candidate_id": "C0133", "city": "Quetta", "years_exp": 10, "raw_skills": "excel, sql, Python3, NLP, dockerized apps, Pandas"}
+{"candidate_id": "C0134", "city": "Quetta", "years_exp": 7, "raw_skills": "docker, Pandas, FastAPI, excel, NLP"}
+{"candidate_id": "C0135", "city": "Rawalpindi", "years_exp": 1, "raw_skills": "python, fastapi, docker, Pandas"}
+{"candidate_id": "C0136", "city": "Islamabad", "years_exp": 4, "raw_skills": "Pandas, Scikit Learn, postgres sql, Python"}
+{"candidate_id": "C0137", "city": "Multan", "years_exp": 10, "raw_skills": "FastAPI, nlp, sklearn, python, MS Excel, dockerized apps"}
+{"candidate_id": "C0138", "city": "Lahore", "years_exp": 4, "raw_skills": "Docker, pandas, T-SQL, FastAPI, Python3"}
+{"candidate_id": "C0139", "city": "Lahore", "years_exp": 4, "raw_skills": "fast api, Docker"}
+{"candidate_id": "C0140", "city": "Lahore", "years_exp": 7, "raw_skills": "scikit-learn, fastapi, Excel, dockerized apps"}
+{"candidate_id": "C0141", "city": "Islamabad", "years_exp": 0, "raw_skills": "fastapi, scikit-learn, nlp, Git, docker, SQL"}
+{"candidate_id": "C0142", "city": "Peshawar", "years_exp": 3, "raw_skills": "github, Excel, natural language processing"}
+{"candidate_id": "C0143", "city": "Karachi", "years_exp": 3, "raw_skills": "Git, MySQL, MS Excel"}
+{"candidate_id": "C0144", "city": "Multan", "years_exp": 5, "raw_skills": "MySQL, Pandas, git, fast api, python, Scikit Learn"}
+{"candidate_id": "C0145", "city": "Quetta", "years_exp": 0, "raw_skills": "NLP, PYTHON, Git, dockerized apps, pandas, sql"}
+{"candidate_id": "C0146", "city": "Islamabad", "years_exp": 3, "raw_skills": "SQL, natural language processing, ml basics, py"}
+{"candidate_id": "C0147", "city": "Peshawar", "years_exp": 0, "raw_skills": "Pandas, dockerized apps, natural language processing, git"}
+{"candidate_id": "C0148", "city": "Peshawar", "years_exp": 0, "raw_skills": "MySQL, natural language processing, dockerized apps, ML"}
+{"candidate_id": "C0149", "city": "Multan", "years_exp": 3, "raw_skills": "ML, Scikit Learn, pd, nlp, Docker, fast api"}
+{"candidate_id": "C0150", "city": "Peshawar", "years_exp": 2, "raw_skills": "natural language processing, MySQL, docker"}
+{"candidate_id": "C0151", "city": "Islamabad", "years_exp": 0, "raw_skills": "fastapi, scikit-learn, git"}
+{"candidate_id": "C0152", "city": "Multan", "years_exp": 1, "raw_skills": "MySQL, natural language processing, Python, Scikit Learn"}
+{"candidate_id": "C0153", "city": "Rawalpindi", "years_exp": 5, "raw_skills": "machine learning, MS Excel, Git"}
+{"candidate_id": "C0154", "city": "Quetta", "years_exp": 2, "raw_skills": "Pandas, git, FastAPI, Excel, T-SQL, ml basics"}
+{"candidate_id": "C0155", "city": "Quetta", "years_exp": 3, "raw_skills": "natural language processing, excel, Docker, sql, github"}
+{"candidate_id": "C0156", "city": "Rawalpindi", "years_exp": 5, "raw_skills": "MySQL, NLP, Excel, ML, py, git"}
+{"candidate_id": "C0157", "city": "Lahore", "years_exp": 3, "raw_skills": "PYTHON, Docker, excel, FastAPI"}
+{"candidate_id": "C0158", "city": "Karachi", "years_exp": 2, "raw_skills": "Python3, scikit-learn, SQL"}
+{"candidate_id": "C0159", "city": "Multan", "years_exp": 0, "raw_skills": "machine learning, git, NLP, pandas, Python"}
+{"candidate_id": "C0160", "city": "Lahore", "years_exp": 0, "raw_skills": "fastapi, Pandas, T-SQL, py"}
+{"candidate_id": "C0161", "city": "Karachi", "years_exp": 10, "raw_skills": "Excel, nlp, Python, sklearn, Pandas"}
+{"candidate_id": "C0162", "city": "Karachi", "years_exp": 4, "raw_skills": "fast api, docker, Machine-Learning, scikit-learn"}
+{"candidate_id": "C0163", "city": "Lahore", "years_exp": 10, "raw_skills": "python, Docker, scikit-learn, Machine-Learning, git"}
+{"candidate_id": "C0164", "city": "Quetta", "years_exp": 1, "raw_skills": "Machine-Learning, Python, Scikit Learn, Pandas"}
+{"candidate_id": "C0165", "city": "Rawalpindi", "years_exp": 0, "raw_skills": "MySQL, git, python"}
+{"candidate_id": "C0166", "city": "Rawalpindi", "years_exp": 2, "raw_skills": "pd, NLP, Docker, git"}
+{"candidate_id": "C0167", "city": "Quetta", "years_exp": 4, "raw_skills": "Python3, sklearn, Pandas, Excel"}
+{"candidate_id": "C0168", "city": "Lahore", "years_exp": 4, "raw_skills": "Machine-Learning, git, natural language processing, MS Excel"}
+{"candidate_id": "C0169", "city": "Multan", "years_exp": 1, "raw_skills": "Machine-Learning, natural language processing, Pandas, MS Excel, py, Scikit Learn"}
+{"candidate_id": "C0170", "city": "Lahore", "years_exp": 4, "raw_skills": "Scikit Learn, Git, Python3, Excel, machine learning"}
+{"candidate_id": "C0171", "city": "Lahore", "years_exp": 1, "raw_skills": "natural language processing, ml basics, python, SQL"}
+{"candidate_id": "C0172", "city": "Peshawar", "years_exp": 5, "raw_skills": "scikit-learn, dockerized apps, py, Pandas"}
+{"candidate_id": "C0173", "city": "Multan", "years_exp": 3, "raw_skills": "Excel, Machine-Learning"}
+{"candidate_id": "C0174", "city": "Lahore", "years_exp": 2, "raw_skills": "fastapi, postgres sql, PYTHON, sklearn"}
+{"candidate_id": "C0175", "city": "Lahore", "years_exp": 5, "raw_skills": "Git, fastapi, pandas, scikit-learn"}
+{"candidate_id": "C0176", "city": "Lahore", "years_exp": 7, "raw_skills": "github, MySQL, Scikit Learn"}
+{"candidate_id": "C0177", "city": "Rawalpindi", "years_exp": 5, "raw_skills": "Pandas, Excel, ML, scikit-learn, docker, SQL"}
+{"candidate_id": "C0178", "city": "Quetta", "years_exp": 7, "raw_skills": "Scikit Learn, NLP"}
+{"candidate_id": "C0179", "city": "Quetta", "years_exp": 7, "raw_skills": "MS Excel, postgres sql, natural language processing"}
+{"candidate_id": "C0180", "city": "Peshawar", "years_exp": 1, "raw_skills": "docker, postgres sql, ml basics, github, Scikit Learn"}
+{"candidate_id": "C0181", "city": "Rawalpindi", "years_exp": 3, "raw_skills": "excel, ML, NLP, fastapi, pandas, Python3"}
+{"candidate_id": "C0182", "city": "Lahore", "years_exp": 7, "raw_skills": "Pandas, SQL, Excel, NLP, Scikit Learn, github"}
+{"candidate_id": "C0183", "city": "Karachi", "years_exp": 0, "raw_skills": "Excel, Machine-Learning, natural language processing"}
+{"candidate_id": "C0184", "city": "Multan", "years_exp": 10, "raw_skills": "Python, pd"}
+{"candidate_id": "C0185", "city": "Faisalabad", "years_exp": 5, "raw_skills": "Git, natural language processing"}
+{"candidate_id": "C0186", "city": "Islamabad", "years_exp": 5, "raw_skills": "docker, pd, git"}
+{"candidate_id": "C0187", "city": "Peshawar", "years_exp": 4, "raw_skills": "git, MS Excel, fast api, Machine-Learning, pd"}
+{"candidate_id": "C0188", "city": "Lahore", "years_exp": 2, "raw_skills": "sklearn, nlp, postgres sql"}
+{"candidate_id": "C0189", "city": "Peshawar", "years_exp": 1, "raw_skills": "FastAPI, ml basics, SQL, Python, NLP"}
+{"candidate_id": "C0190", "city": "Karachi", "years_exp": 0, "raw_skills": "Git, NLP, MS Excel"}
+{"candidate_id": "C0191", "city": "Quetta", "years_exp": 2, "raw_skills": "NLP, git, fastapi, MySQL, Pandas"}
+{"candidate_id": "C0192", "city": "Rawalpindi", "years_exp": 3, "raw_skills": "py, MySQL, docker, NLP, machine learning, Scikit Learn"}
+{"candidate_id": "C0193", "city": "Lahore", "years_exp": 4, "raw_skills": "Pandas, T-SQL, dockerized apps, Excel, fastapi, git"}
+{"candidate_id": "C0194", "city": "Multan", "years_exp": 7, "raw_skills": "scikit-learn, nlp, Excel, dockerized apps"}
+{"candidate_id": "C0195", "city": "Peshawar", "years_exp": 5, "raw_skills": "Python, Excel"}
+{"candidate_id": "C0196", "city": "Peshawar", "years_exp": 7, "raw_skills": "git, ml basics, natural language processing, Excel, Pandas, dockerized apps"}
+{"candidate_id": "C0197", "city": "Karachi", "years_exp": 10, "raw_skills": "NLP, github, pandas, FastAPI, PYTHON, Machine-Learning"}
+{"candidate_id": "C0198", "city": "Rawalpindi", "years_exp": 0, "raw_skills": "pandas, fast api, PYTHON, MS Excel, nlp"}
+{"candidate_id": "C0199", "city": "Karachi", "years_exp": 1, "raw_skills": "SQL, FastAPI, Python, NLP, ml basics, dockerized apps"}
+{"candidate_id": "C0200", "city": "Peshawar", "years_exp": 2, "raw_skills": "FastAPI, NLP, scikit-learn, Git, Excel, Pandas"}
+{"candidate_id": "C0201", "city": "Quetta", "years_exp": 3, "raw_skills": "git, FastAPI, NLP, ML, pd, dockerized apps"}
+{"candidate_id": "C0202", "city": "Peshawar", "years_exp": 1, "raw_skills": "Scikit Learn, natural language processing, pd, ml basics, py"}
+{"candidate_id": "C0203", "city": "Rawalpindi", "years_exp": 1, "raw_skills": "py, pd, MySQL, ml basics"}
+{"candidate_id": "C0204", "city": "Rawalpindi", "years_exp": 1, "raw_skills": "pd, natural language processing, excel, SQL, python, github"}
+{"candidate_id": "C0205", "city": "Quetta", "years_exp": 0, "raw_skills": "MySQL, dockerized apps"}
+{"candidate_id": "C0206", "city": "Quetta", "years_exp": 1, "raw_skills": "py, natural language processing, ml basics"}
+{"candidate_id": "C0207", "city": "Karachi", "years_exp": 1, "raw_skills": "scikit-learn, pd, PYTHON, docker"}
+{"candidate_id": "C0208", "city": "Lahore", "years_exp": 3, "raw_skills": "ML, Python3, docker, git, FastAPI"}
+{"candidate_id": "C0209", "city": "Lahore", "years_exp": 3, "raw_skills": "github, NLP, MS Excel, SQL"}
+{"candidate_id": "C0210", "city": "Faisalabad", "years_exp": 10, "raw_skills": "git, pd, Machine-Learning"}
+{"candidate_id": "C0211", "city": "Lahore", "years_exp": 1, "raw_skills": "Machine-Learning, docker, NLP"}
+{"candidate_id": "C0212", "city": "Rawalpindi", "years_exp": 5, "raw_skills": "git, sklearn, FastAPI"}
+{"candidate_id": "C0213", "city": "Lahore", "years_exp": 5, "raw_skills": "Scikit Learn, Pandas, Python, machine learning"}
+{"candidate_id": "C0214", "city": "Rawalpindi", "years_exp": 1, "raw_skills": "machine learning, dockerized apps, Pandas, sklearn"}
+{"candidate_id": "C0215", "city": "Quetta", "years_exp": 7, "raw_skills": "github, Machine-Learning, MS Excel"}
+{"candidate_id": "C0216", "city": "Lahore", "years_exp": 0, "raw_skills": "fast api, MySQL, git"}
+{"candidate_id": "C0217", "city": "Quetta", "years_exp": 0, "raw_skills": "NLP, fastapi, ML, T-SQL, Git, pandas"}
+{"candidate_id": "C0218", "city": "Karachi", "years_exp": 4, "raw_skills": "machine learning, natural language processing, Docker, fast api, Pandas"}
+{"candidate_id": "C0219", "city": "Karachi", "years_exp": 0, "raw_skills": "py, FastAPI, sql, Excel"}
+{"candidate_id": "C0220", "city": "Multan", "years_exp": 0, "raw_skills": "py, Pandas, Docker, postgres sql, Git"}
+{"candidate_id": "C0221", "city": "Quetta", "years_exp": 7, "raw_skills": "ML, Scikit Learn, SQL, git, pandas, FastAPI"}
+{"candidate_id": "C0222", "city": "Lahore", "years_exp": 0, "raw_skills": "NLP, docker, FastAPI, SQL, github"}
+{"candidate_id": "C0223", "city": "Karachi", "years_exp": 1, "raw_skills": "excel, PYTHON, fastapi, postgres sql, natural language processing"}
+{"candidate_id": "C0224", "city": "Rawalpindi", "years_exp": 0, "raw_skills": "docker, github"}
+{"candidate_id": "C0225", "city": "Peshawar", "years_exp": 1, "raw_skills": "natural language processing, pd, FastAPI"}
+{"candidate_id": "C0226", "city": "Islamabad", "years_exp": 4, "raw_skills": "Machine-Learning, NLP, fastapi, github"}
+{"candidate_id": "C0227", "city": "Faisalabad", "years_exp": 4, "raw_skills": "github, Python3, Scikit Learn, MS Excel, Docker, fastapi"}
+{"candidate_id": "C0228", "city": "Islamabad", "years_exp": 5, "raw_skills": "nlp, Git, fast api"}
+{"candidate_id": "C0229", "city": "Islamabad", "years_exp": 4, "raw_skills": "NLP, dockerized apps"}
+{"candidate_id": "C0230", "city": "Peshawar", "years_exp": 0, "raw_skills": "pd, fastapi, sklearn"}
+{"candidate_id": "C0231", "city": "Rawalpindi", "years_exp": 5, "raw_skills": "fast api, python, pandas, excel, Scikit Learn, github"}
+{"candidate_id": "C0232", "city": "Quetta", "years_exp": 1, "raw_skills": "scikit-learn, pandas, python"}
+{"candidate_id": "C0233", "city": "Faisalabad", "years_exp": 3, "raw_skills": "FastAPI, Docker, Excel, pd, Machine-Learning, sklearn"}
+{"candidate_id": "C0234", "city": "Rawalpindi", "years_exp": 1, "raw_skills": "Git, excel, MySQL, Docker, sklearn, fastapi"}
+{"candidate_id": "C0235", "city": "Multan", "years_exp": 2, "raw_skills": "pd, natural language processing"}
+{"candidate_id": "C0236", "city": "Quetta", "years_exp": 7, "raw_skills": "FastAPI, Scikit Learn, excel"}
+{"candidate_id": "C0237", "city": "Islamabad", "years_exp": 7, "raw_skills": "pandas, github, NLP, fastapi"}
+{"candidate_id": "C0238", "city": "Islamabad", "years_exp": 1, "raw_skills": "machine learning, natural language processing, python, pandas, Git"}
+{"candidate_id": "C0239", "city": "Quetta", "years_exp": 3, "raw_skills": "ML, PYTHON"}
+{"candidate_id": "C0240", "city": "Karachi", "years_exp": 0, "raw_skills": "Excel, Git"}
+{"candidate_id": "C0241", "city": "Islamabad", "years_exp": 0, "raw_skills": "natural language processing, Docker, python, github, pd, ml basics"}
+{"candidate_id": "C0242", "city": "Faisalabad", "years_exp": 3, "raw_skills": "nlp, ML"}
+{"candidate_id": "C0243", "city": "Rawalpindi", "years_exp": 2, "raw_skills": "Docker, T-SQL, scikit-learn, fast api"}
+{"candidate_id": "C0244", "city": "Multan", "years_exp": 7, "raw_skills": "py, postgres sql"}
+{"candidate_id": "C0245", "city": "Karachi", "years_exp": 1, "raw_skills": "py, Excel, Machine-Learning, natural language processing, fastapi"}
+{"candidate_id": "C0246", "city": "Faisalabad", "years_exp": 7, "raw_skills": "excel, git, pd"}
+{"candidate_id": "C0247", "city": "Rawalpindi", "years_exp": 10, "raw_skills": "Python, ml basics, scikit-learn, MS Excel, SQL, pd"}
+{"candidate_id": "C0248", "city": "Peshawar", "years_exp": 0, "raw_skills": "nlp, Scikit Learn, dockerized apps, git, Excel"}
+{"candidate_id": "C0249", "city": "Multan", "years_exp": 3, "raw_skills": "docker, FastAPI"}
+{"candidate_id": "C0250", "city": "Peshawar", "years_exp": 7, "raw_skills": "Pandas, git"}
+{"candidate_id": "C0251", "city": "Faisalabad", "years_exp": 1, "raw_skills": "Docker, ML, Excel, python, pandas"}
+{"candidate_id": "C0252", "city": "Faisalabad", "years_exp": 0, "raw_skills": "machine learning, docker, sklearn, MS Excel, Python3"}
+{"candidate_id": "C0253", "city": "Karachi", "years_exp": 0, "raw_skills": "postgres sql, ml basics, docker"}
+{"candidate_id": "C0254", "city": "Multan", "years_exp": 0, "raw_skills": "NLP, sql, sklearn, Docker"}
+{"candidate_id": "C0255", "city": "Lahore", "years_exp": 1, "raw_skills": "fastapi, NLP, Machine-Learning, sklearn, MS Excel, SQL"}
+{"candidate_id": "C0256", "city": "Rawalpindi", "years_exp": 5, "raw_skills": "Pandas, Docker, excel, fast api, py"}
+{"candidate_id": "C0257", "city": "Peshawar", "years_exp": 10, "raw_skills": "machine learning, Pandas"}
+{"candidate_id": "C0258", "city": "Rawalpindi", "years_exp": 5, "raw_skills": "Scikit Learn, git, MS Excel, FastAPI, natural language processing"}
+{"candidate_id": "C0259", "city": "Multan", "years_exp": 2, "raw_skills": "ml basics, dockerized apps, scikit-learn, MS Excel"}
+{"candidate_id": "C0260", "city": "Rawalpindi", "years_exp": 5, "raw_skills": "scikit-learn, T-SQL, fastapi, pd, Docker"}
+{"candidate_id": "C0261", "city": "Islamabad", "years_exp": 4, "raw_skills": "MySQL, docker, Git, Excel"}
+{"candidate_id": "C0262", "city": "Karachi", "years_exp": 3, "raw_skills": "T-SQL, github, natural language processing, Pandas, fast api"}
+{"candidate_id": "C0263", "city": "Peshawar", "years_exp": 4, "raw_skills": "excel, T-SQL, nlp, dockerized apps, github, ml basics"}
+{"candidate_id": "C0264", "city": "Rawalpindi", "years_exp": 5, "raw_skills": "Python3, SQL"}
+{"candidate_id": "C0265", "city": "Multan", "years_exp": 0, "raw_skills": "docker, Git, machine learning, NLP"}
+{"candidate_id": "C0266", "city": "Quetta", "years_exp": 1, "raw_skills": "Machine-Learning, sklearn"}
+{"candidate_id": "C0267", "city": "Karachi", "years_exp": 3, "raw_skills": "Git, scikit-learn, MS Excel, python, fast api, nlp"}
+{"candidate_id": "C0268", "city": "Islamabad", "years_exp": 3, "raw_skills": "ML, fast api"}
+{"candidate_id": "C0269", "city": "Rawalpindi", "years_exp": 5, "raw_skills": "docker, github, fast api, MS Excel, NLP, sql"}
+{"candidate_id": "C0270", "city": "Islamabad", "years_exp": 3, "raw_skills": "Docker, Excel, python, Scikit Learn, sql, natural language processing"}
+{"candidate_id": "C0271", "city": "Multan", "years_exp": 10, "raw_skills": "fast api, Git, T-SQL, Machine-Learning"}
+{"candidate_id": "C0272", "city": "Lahore", "years_exp": 1, "raw_skills": "Excel, SQL, Scikit Learn, Machine-Learning, fast api"}
+{"candidate_id": "C0273", "city": "Multan", "years_exp": 4, "raw_skills": "SQL, FastAPI, pd, Python"}
+{"candidate_id": "C0274", "city": "Islamabad", "years_exp": 3, "raw_skills": "ML, dockerized apps, nlp, postgres sql, FastAPI, pandas"}
+{"candidate_id": "C0275", "city": "Quetta", "years_exp": 4, "raw_skills": "excel, Python, sklearn, natural language processing, fast api"}
+{"candidate_id": "C0276", "city": "Faisalabad", "years_exp": 1, "raw_skills": "dockerized apps, git, nlp, MySQL, python"}
+{"candidate_id": "C0277", "city": "Peshawar", "years_exp": 7, "raw_skills": "pd, machine learning, github, excel, sklearn, fast api"}
+{"candidate_id": "C0278", "city": "Lahore", "years_exp": 1, "raw_skills": "git, NLP"}
+{"candidate_id": "C0279", "city": "Rawalpindi", "years_exp": 10, "raw_skills": "python, Git, pandas, ML"}
+{"candidate_id": "C0280", "city": "Peshawar", "years_exp": 7, "raw_skills": "excel, docker, ML, pandas"}
+{"candidate_id": "C0281", "city": "Faisalabad", "years_exp": 7, "raw_skills": "Excel, NLP, Machine-Learning, github"}
+{"candidate_id": "C0282", "city": "Islamabad", "years_exp": 1, "raw_skills": "machine learning, Docker"}
+{"candidate_id": "C0283", "city": "Faisalabad", "years_exp": 4, "raw_skills": "ml basics, sklearn, fastapi"}
+{"candidate_id": "C0284", "city": "Quetta", "years_exp": 3, "raw_skills": "github, MySQL, natural language processing, FastAPI, Pandas"}
+{"candidate_id": "C0285", "city": "Quetta", "years_exp": 2, "raw_skills": "python, T-SQL, Git, scikit-learn, Docker, ML"}
+{"candidate_id": "C0286", "city": "Lahore", "years_exp": 5, "raw_skills": "Pandas, sklearn, machine learning, excel"}
+{"candidate_id": "C0287", "city": "Karachi", "years_exp": 4, "raw_skills": "postgres sql, ml basics"}
+{"candidate_id": "C0288", "city": "Peshawar", "years_exp": 2, "raw_skills": "Machine-Learning, pandas, Excel"}
+{"candidate_id": "C0289", "city": "Faisalabad", "years_exp": 1, "raw_skills": "scikit-learn, ml basics"}
+{"candidate_id": "C0290", "city": "Quetta", "years_exp": 0, "raw_skills": "sql, excel, PYTHON, nlp, fast api"}
+{"candidate_id": "C0291", "city": "Quetta", "years_exp": 0, "raw_skills": "sklearn, SQL"}
+{"candidate_id": "C0292", "city": "Faisalabad", "years_exp": 1, "raw_skills": "docker, MySQL, NLP"}
+{"candidate_id": "C0293", "city": "Rawalpindi", "years_exp": 1, "raw_skills": "machine learning, Excel, SQL, Pandas, Docker"}
+{"candidate_id": "C0294", "city": "Multan", "years_exp": 3, "raw_skills": "excel, git, fast api, py, Docker"}
+{"candidate_id": "C0295", "city": "Faisalabad", "years_exp": 0, "raw_skills": "fastapi, pd, T-SQL"}
+{"candidate_id": "C0296", "city": "Rawalpindi", "years_exp": 5, "raw_skills": "FastAPI, NLP, Excel, scikit-learn"}
+{"candidate_id": "C0297", "city": "Islamabad", "years_exp": 4, "raw_skills": "sql, fast api, git, sklearn, Pandas"}
+{"candidate_id": "C0298", "city": "Karachi", "years_exp": 0, "raw_skills": "docker, Scikit Learn, machine learning, excel, FastAPI, Python"}
+{"candidate_id": "C0299", "city": "Islamabad", "years_exp": 2, "raw_skills": "NLP, pandas, dockerized apps, fast api, Scikit Learn"}
+{"candidate_id": "C0300", "city": "Islamabad", "years_exp": 7, "raw_skills": "pd, SQL"}

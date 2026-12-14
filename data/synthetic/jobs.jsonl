@@ -1,0 +1,60 @@
+{"job_id": "J001", "title": "Python Developer", "city": "Rawalpindi", "min_years_exp": 0, "required_skills": ["docker", "sql", "pandas"]}
+{"job_id": "J002", "title": "ML Engineer", "city": "Quetta", "min_years_exp": 3, "required_skills": ["sql", "docker"]}
+{"job_id": "J003", "title": "Data Analyst", "city": "Islamabad", "min_years_exp": 5, "required_skills": ["python", "pandas", "machine learning", "excel"]}
+{"job_id": "J004", "title": "NLP Engineer", "city": "Faisalabad", "min_years_exp": 0, "required_skills": ["machine learning", "git"]}
+{"job_id": "J005", "title": "Data Analyst", "city": "Peshawar", "min_years_exp": 2, "required_skills": ["machine learning", "pandas", "sql"]}
+{"job_id": "J006", "title": "ML Engineer", "city": "Quetta", "min_years_exp": 2, "required_skills": ["nlp", "sql", "pandas"]}
+{"job_id": "J007", "title": "Backend Developer", "city": "Peshawar", "min_years_exp": 0, "required_skills": ["scikit-learn", "python", "git", "docker"]}
+{"job_id": "J008", "title": "Data Analyst", "city": "Karachi", "min_years_exp": 0, "required_skills": ["sql", "excel", "fastapi"]}
+{"job_id": "J009", "title": "NLP Engineer", "city": "Multan", "min_years_exp": 0, "required_skills": ["python", "git"]}
+{"job_id": "J010", "title": "Python Developer", "city": "Rawalpindi", "min_years_exp": 1, "required_skills": ["python", "nlp"]}
+{"job_id": "J011", "title": "AI Intern", "city": "Lahore", "min_years_exp": 3, "required_skills": ["docker", "scikit-learn"]}
+{"job_id": "J012", "title": "Backend Developer", "city": "Rawalpindi", "min_years_exp": 3, "required_skills": ["sql", "nlp", "python"]}
+{"job_id": "J013", "title": "BI Analyst", "city": "Faisalabad", "min_years_exp": 1, "required_skills": ["docker", "sql"]}
+{"job_id": "J014", "title": "Data Analyst", "city": "Peshawar", "min_years_exp": 0, "required_skills": ["sql", "nlp", "git"]}
+{"job_id": "J015", "title": "BI Analyst", "city": "Peshawar", "min_years_exp": 3, "required_skills": ["excel", "pandas", "fastapi"]}
+{"job_id": "J016", "title": "Backend Developer", "city": "Karachi", "min_years_exp": 2, "required_skills": ["fastapi", "nlp", "excel"]}
+{"job_id": "J017", "title": "NLP Engineer", "city": "Karachi", "min_years_exp": 1, "required_skills": ["fastapi", "nlp"]}
+{"job_id": "J018", "title": "ML Engineer", "city": "Rawalpindi", "min_years_exp": 3, "required_skills": ["docker", "pandas"]}
+{"job_id": "J019", "title": "Data Analyst", "city": "Islamabad", "min_years_exp": 5, "required_skills": ["docker", "git"]}
+{"job_id": "J020", "title": "Python Developer", "city": "Peshawar", "min_years_exp": 2, "required_skills": ["sql", "python", "fastapi"]}
+{"job_id": "J021", "title": "Python Developer", "city": "Lahore", "min_years_exp": 3, "required_skills": ["sql", "excel", "machine learning", "scikit-learn"]}
+{"job_id": "J022", "title": "AI Intern", "city": "Faisalabad", "min_years_exp": 1, "required_skills": ["python", "docker", "machine learning", "sql"]}
+{"job_id": "J023", "title": "AI Intern", "city": "Rawalpindi", "min_years_exp": 0, "required_skills": ["scikit-learn", "excel", "git"]}
+{"job_id": "J024", "title": "Backend Developer", "city": "Lahore", "min_years_exp": 0, "required_skills": ["machine learning", "sql"]}
+{"job_id": "J025", "title": "ML Engineer", "city": "Peshawar", "min_years_exp": 0, "required_skills": ["git", "scikit-learn", "docker"]}
+{"job_id": "J026", "title": "ML Engineer", "city": "Lahore", "min_years_exp": 0, "required_skills": ["pandas", "git", "excel"]}
+{"job_id": "J027", "title": "NLP Engineer", "city": "Islamabad", "min_years_exp": 0, "required_skills": ["pandas", "python", "fastapi", "docker"]}
+{"job_id": "J028", "title": "Data Analyst", "city": "Faisalabad", "min_years_exp": 1, "required_skills": ["fastapi", "scikit-learn", "docker", "pandas"]}
+{"job_id": "J029", "title": "BI Analyst", "city": "Rawalpindi", "min_years_exp": 0, "required_skills": ["python", "docker"]}
+{"job_id": "J030", "title": "Data Analyst", "city": "Karachi", "min_years_exp": 0, "required_skills": ["sql", "machine learning", "excel"]}
+{"job_id": "J031", "title": "NLP Engineer", "city": "Lahore", "min_years_exp": 3, "required_skills": ["fastapi", "docker"]}
+{"job_id": "J032", "title": "Data Scientist", "city": "Quetta", "min_years_exp": 0, "required_skills": ["pandas", "sql", "python", "git"]}
+{"job_id": "J033", "title": "Data Analyst", "city": "Quetta", "min_years_exp": 0, "required_skills": ["scikit-learn", "sql"]}
+{"job_id": "J034", "title": "Python Developer", "city": "Quetta", "min_years_exp": 0, "required_skills": ["excel", "docker"]}
+{"job_id": "J035", "title": "Data Scientist", "city": "Islamabad", "min_years_exp": 1, "required_skills": ["docker", "machine learning", "scikit-learn"]}
+{"job_id": "J036", "title": "Data Scientist", "city": "Faisalabad", "min_years_exp": 2, "required_skills": ["git", "machine learning", "python"]}
+{"job_id": "J037", "title": "ML Engineer", "city": "Faisalabad", "min_years_exp": 2, "required_skills": ["nlp", "git", "python"]}
+{"job_id": "J038", "title": "Data Scientist", "city": "Karachi", "min_years_exp": 2, "required_skills": ["docker", "fastapi"]}
+{"job_id": "J039", "title": "NLP Engineer", "city": "Multan", "min_years_exp": 1, "required_skills": ["scikit-learn", "git", "nlp", "machine learning"]}
+{"job_id": "J040", "title": "Data Scientist", "city": "Karachi", "min_years_exp": 1, "required_skills": ["python", "scikit-learn"]}
+{"job_id": "J041", "title": "NLP Engineer", "city": "Rawalpindi", "min_years_exp": 0, "required_skills": ["git", "nlp"]}
+{"job_id": "J042", "title": "AI Intern", "city": "Karachi", "min_years_exp": 0, "required_skills": ["fastapi", "excel"]}
+{"job_id": "J043", "title": "Data Scientist", "city": "Peshawar", "min_years_exp": 5, "required_skills": ["docker", "scikit-learn", "machine learning", "sql"]}
+{"job_id": "J044", "title": "Backend Developer", "city": "Rawalpindi", "min_years_exp": 2, "required_skills": ["scikit-learn", "python", "excel", "pandas"]}
+{"job_id": "J045", "title": "ML Engineer", "city": "Karachi", "min_years_exp": 0, "required_skills": ["pandas", "machine learning", "git", "python"]}
+{"job_id": "J046", "title": "NLP Engineer", "city": "Rawalpindi", "min_years_exp": 0, "required_skills": ["fastapi", "python", "git", "nlp"]}
+{"job_id": "J047", "title": "Data Analyst", "city": "Islamabad", "min_years_exp": 3, "required_skills": ["machine learning", "scikit-learn", "python"]}
+{"job_id": "J048", "title": "NLP Engineer", "city": "Multan", "min_years_exp": 3, "required_skills": ["machine learning", "sql", "scikit-learn", "python"]}
+{"job_id": "J049", "title": "NLP Engineer", "city": "Islamabad", "min_years_exp": 0, "required_skills": ["scikit-learn", "pandas"]}
+{"job_id": "J050", "title": "NLP Engineer", "city": "Rawalpindi", "min_years_exp": 5, "required_skills": ["docker", "git", "scikit-learn", "sql"]}
+{"job_id": "J051", "title": "AI Intern", "city": "Islamabad", "min_years_exp": 0, "required_skills": ["machine learning", "docker", "pandas", "scikit-learn"]}
+{"job_id": "J052", "title": "NLP Engineer", "city": "Rawalpindi", "min_years_exp": 5, "required_skills": ["python", "docker", "excel", "sql"]}
+{"job_id": "J053", "title": "ML Engineer", "city": "Rawalpindi", "min_years_exp": 1, "required_skills": ["sql", "git", "machine learning", "nlp"]}
+{"job_id": "J054", "title": "BI Analyst", "city": "Karachi", "min_years_exp": 1, "required_skills": ["machine learning", "sql", "scikit-learn"]}
+{"job_id": "J055", "title": "NLP Engineer", "city": "Faisalabad", "min_years_exp": 0, "required_skills": ["fastapi", "sql"]}
+{"job_id": "J056", "title": "Python Developer", "city": "Islamabad", "min_years_exp": 2, "required_skills": ["python", "excel", "docker", "fastapi"]}
+{"job_id": "J057", "title": "ML Engineer", "city": "Quetta", "min_years_exp": 3, "required_skills": ["docker", "scikit-learn", "excel"]}
+{"job_id": "J058", "title": "Data Analyst", "city": "Faisalabad", "min_years_exp": 0, "required_skills": ["fastapi", "machine learning", "git", "python"]}
+{"job_id": "J059", "title": "NLP Engineer", "city": "Islamabad", "min_years_exp": 2, "required_skills": ["pandas", "sql", "nlp"]}
+{"job_id": "J060", "title": "ML Engineer", "city": "Peshawar", "min_years_exp": 3, "required_skills": ["sql", "nlp"]}
