@@ -1,4 +1,3 @@
-
 import json
 from pathlib import Path
 from src.matcher.taxonomy.normalizer import extract_skills
@@ -45,6 +44,7 @@ def experience_alignment(candidate_years: float, required_years: float) -> float
         return 1.0
     return min(1.0, candidate_years / required_years)
 
+
 def text_similarity(resume_text: str, job_text: str) -> float:
     """TF-IDF cosine similarity (0.0 se 1.0)."""
     if not resume_text.strip() or not job_text.strip():
@@ -52,6 +52,8 @@ def text_similarity(resume_text: str, job_text: str) -> float:
     vec = TfidfVectorizer(sublinear_tf=True)
     matrix = vec.fit_transform([job_text, resume_text])
     return float(cosine_similarity(matrix[0], matrix[1])[0][0])
+
+
 def rank(resume_text: str, resume_years: float, job: dict, cfg: dict = None) -> dict:
     """Ek resume ko ek job ke khilaf score karta hai."""
     cfg = cfg or load_config()
@@ -78,3 +80,10 @@ def rank(resume_text: str, resume_years: float, job: dict, cfg: dict = None) -> 
             "experience": round(exp, 2),
         },
     }
+
+
+def baseline_score(resume_text: str, job: dict) -> float:
+    """Sirf keyword overlap: job ki sab skills mein se resume mein kitni hain (0.0 se 1.0)."""
+    resume_skills = extract_skills(resume_text)["canonical_skills"]
+    all_skills = job["mandatory_skills"] + job["preferred_skills"]
+    return coverage(all_skills, resume_skills)
