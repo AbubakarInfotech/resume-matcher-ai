@@ -1,0 +1,70 @@
+{
+  "job": {
+    "mandatory_skills": ["python", "fastapi", "sql", "rest api"],
+    "preferred_skills": ["docker", "git"],
+    "description": "python fastapi sql rest api backend developer",
+    "required_years": 2
+  },
+  "resumes": [
+    {
+      "id": "R01",
+      "text": "Resume Matcher: built a REST API with FastAPI and SQL in Python. I use Git and Docker.",
+      "years": 3,
+      "label": 3
+    },
+    {
+      "id": "R02",
+      "text": "I build websites in Java and Spring Boot. I know Oracle.",
+      "years": 4,
+      "label": 0
+    },
+    {
+      "id": "R03",
+      "text": "I know Python and SQL. I am learning web development.",
+      "years": 1,
+      "label": 1
+    },
+        {
+      "id": "R04",
+      "text": "I know Python, Docker and Git.",
+      "years": 3,
+      "label": 1
+    },
+    {
+      "id": "R05",
+      "text": "I built an API with FastAPI and SQL in Python.",
+      "years": 3,
+      "label": 2
+    },
+    {
+  "id": "R06",
+  "text": "Passionate backend developer. Backend developer, REST API developer, FastAPI developer, SQL developer, Python developer, backend developer team player.",
+  "years": 1,
+  "label": 2
+},
+{
+  "id": "R07",
+  "text": "Developed web applications using Python, Flask, SQL and REST API. Built backend services and database integration.",
+  "years": 2,
+  "label": 2
+},
+{
+  "id": "R08",
+  "text": "Java developer with Spring Boot, Hibernate, MySQL and REST services. Built enterprise backend applications.",
+  "years": 3,
+  "label": 0
+},
+{
+  "id": "R09",
+  "text": "Fresh graduate. Python, FastAPI, SQL and REST API. No professional or academic project experience.",
+  "years": 0,
+  "label": 2
+},
+{
+  "id": "R10",
+  "text": "Python Python Python Python Python. Python developer. Python programming.",
+  "years": 1,
+  "label": 1
+}
+  ]
+}
