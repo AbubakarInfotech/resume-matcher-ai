@@ -1,0 +1,12 @@
+{
+  "weights": {
+    "mandatory_skills": 0.55,
+    "preferred_skills": 0.20,
+    "text_similarity": 0.15,
+    "experience": 0.10
+  },
+  "guardrail": {
+    "min_mandatory_coverage": 0.50,
+    "score_cap": 55.0
+  }
+}

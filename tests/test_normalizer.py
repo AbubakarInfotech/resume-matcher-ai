@@ -76,3 +76,7 @@ def test_pd_inside_a_word_does_not_match_pandas():
 def test_cpp_inside_a_word_does_not_match():
     result = extract_skills("abc++ code")
     assert result["canonical_skills"] == []
+    
+def test_skill_at_end_of_sentence_matches():
+    result = extract_skills("I know Python.")
+    assert "python" in result["canonical_skills"]
