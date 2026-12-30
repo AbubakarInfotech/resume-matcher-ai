@@ -40,3 +40,9 @@ def test_oversized_resume_returns_422():
     bad = {**VALID, "candidate_resume": "a" * (50 * 1024 + 1)}
     response = client.post("/api/v1/match", json=bad)
     assert response.status_code == 422
+    
+def test_valid_request_returns_expected_fields():
+    data = client.post("/api/v1/match", json=VALID).json()
+    assert data["missing_required"] == ["docker"]
+    assert 0 <= data["score"] <= 100
+    assert data["request_id"].startswith("req_")
