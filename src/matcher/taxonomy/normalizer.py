@@ -1,3 +1,4 @@
+from functools import lru_cache
 import json
 import re
 from pathlib import Path
@@ -11,7 +12,7 @@ def alias_in_text(alias, text):
     
     
     return re.search(pattern, text) is not None
-
+@lru_cache(maxsize=1)
 
 def load_taxonomy():
     with open(TAXONOMY_PATH, encoding="utf-8") as f:
