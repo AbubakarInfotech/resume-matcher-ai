@@ -46,3 +46,15 @@ def test_valid_request_returns_expected_fields():
     assert data["missing_required"] == ["docker"]
     assert 0 <= data["score"] <= 100
     assert data["request_id"].startswith("req_")
+    
+    
+    
+    
+def test_multibyte_oversized_resume_returns_422():
+    bad = {**VALID, "candidate_resume": "é" * 25_601}
+    response = client.post("/api/v1/match", json=bad)
+    assert response.status_code == 422 
+def test_multibyte_oversized_resume_returns_422():
+    bad = {**VALID, "candidate_resume": "é" * 25_601}
+    response = client.post("/api/v1/match", json=bad)
+    assert response.status_code == 422

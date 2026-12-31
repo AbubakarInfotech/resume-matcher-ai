@@ -1,14 +1,17 @@
+
 import time
 import uuid
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 
 from src.matcher.ranking.hybrid_matcher import load_config, rank
 from src.matcher.taxonomy.normalizer import load_taxonomy
 
+
 MODEL_VERSION = "hybrid-v1.0"
+MAX_RESUME_BYTES = 50 * 1024
 
 
 @asynccontextmanager
@@ -22,11 +25,21 @@ app = FastAPI(title="Resume Matcher API", lifespan=lifespan)
 
 
 class MatchRequest(BaseModel):
-    candidate_resume: str = Field(max_length=50 * 1024)
+    candidate_resume: str
     candidate_years_exp: float = Field(ge=0)
     job_title: str = Field(min_length=1)
     required_skills: list[str] = Field(max_length=100)
-    preferred_skills: list[str] = Field(default_factory=list, max_length=100)
+    preferred_skills: list[str] = Field(
+        default_factory=list,
+        max_length=100
+    )
+
+    @field_validator("candidate_resume")
+    @classmethod
+    def resume_not_too_big(cls, value: str) -> str:
+        if len(value.encode("utf-8")) > MAX_RESUME_BYTES:
+            raise ValueError("candidate_resume must be at most 50KB")
+        return value
 
 
 @app.post("/api/v1/match")
@@ -37,8 +50,10 @@ def match(payload: MatchRequest):
         "mandatory_skills": payload.required_skills,
         "preferred_skills": payload.preferred_skills,
         "description": (
-            payload.job_title + " " +
-            " ".join(payload.required_skills + payload.preferred_skills)
+            payload.job_title + " "
+            + " ".join(
+                payload.required_skills + payload.preferred_skills
+            )
         ),
         "required_years": 0,
     }
@@ -54,11 +69,16 @@ def match(payload: MatchRequest):
         "matched_required": result["matched_required"],
         "missing_required": result["missing_required"],
         "model_version": MODEL_VERSION,
-        "latency_ms": round((time.perf_counter() - start) * 1000, 1),
+        "latency_ms": round(
+            (time.perf_counter() - start) * 1000, 1
+        ),
         "request_id": "req_" + uuid.uuid4().hex[:6],
     }
 
 
 @app.get("/healthz")
 def healthz():
-    return {"status": "ok", "model_version": MODEL_VERSION}
+    return {
+        "status": "ok",
+        "model_version": MODEL_VERSION
+    }
