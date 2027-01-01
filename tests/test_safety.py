@@ -207,3 +207,8 @@ def test_safe_feedback_preserves_deterministic_score():
 
     # Feedback cannot override the numeric score
     assert "score" not in injected_result["feedback"]
+def test_redact_international_phone_with_country_hyphen():
+    result = redact_pii("Call +92-300-1234567")
+
+    assert result == "Call [REDACTED_PHONE]"
+    assert "+92-300-1234567" not in result

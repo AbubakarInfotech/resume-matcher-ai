@@ -1,9 +1,11 @@
 import time
 import uuid
 from contextlib import asynccontextmanager
-
+from fastapi import Request
+from fastapi.exceptions import RequestValidationError
+from fastapi.responses import JSONResponse
 from fastapi import FastAPI
-from pydantic import BaseModel, Field, field_validator
+from pydantic import BaseModel, Field, errors, field_validator
 
 from src.matcher.ranking.hybrid_matcher import load_config
 from src.matcher.safety.guardrails import rank_with_safe_feedback
@@ -22,13 +24,20 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(title="Resume Matcher API", lifespan=lifespan)
+@app.exception_handler(RequestValidationError)
+async def validation_handler(request: Request, exc: RequestValidationError):
+    errors = [
+        {"loc": e["loc"], "msg": e["msg"], "type": e["type"]}
+        for e in exc.errors()
+    ]
+    return JSONResponse(status_code=422, content={"detail": errors})
 
 
 class MatchRequest(BaseModel):
     candidate_resume: str
     candidate_years_exp: float = Field(ge=0)
     job_title: str = Field(min_length=1)
-    required_skills: list[str] = Field(max_length=100)
+    required_skills: list[str] = Field(min_length=1, max_length=100)
     preferred_skills: list[str] = Field(
         default_factory=list,
         max_length=100

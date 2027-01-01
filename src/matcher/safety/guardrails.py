@@ -12,7 +12,10 @@ logger = logging.getLogger(__name__)
 # ==========================================
 
 CNIC_RE = re.compile(r"\d{5}-\d{7}-\d")
-PHONE_RE = re.compile(r"(\+92|0)3\d{2}-?\d{7}")
+
+# Supports local and international Pakistani phone formats
+PHONE_RE = re.compile(r"(?:\+92[-\s]?|0)3\d{2}[-\s]?\d{7}")
+
 EMAIL_RE = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")
 
 
@@ -218,3 +221,8 @@ def rank_with_safe_feedback(
             "prompt_injection_detected": injection_detected,
         },
     }
+def test_redact_international_phone_with_country_hyphen():
+    result = redact_pii("Call +92-300-1234567")
+
+    assert result == "Call [REDACTED_PHONE]"
+    assert "+92-300-1234567" not in result
