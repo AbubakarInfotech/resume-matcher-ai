@@ -3,48 +3,36 @@ import re
 
 from pydantic import BaseModel, ConfigDict, Field
 
-
 logger = logging.getLogger(__name__)
-
 
 # ==========================================
 # 1. PII REDACTION
 # ==========================================
 
 CNIC_RE = re.compile(r"\d{5}-\d{7}-\d")
-
-# Supports local and international Pakistani phone formats
 PHONE_RE = re.compile(r"(?:\+92[-\s]?|0)3\d{2}[-\s]?\d{7}")
-
 EMAIL_RE = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")
 
 
 def redact_pii(text: str) -> str:
-    """Replace Pakistani CNICs, phone numbers and emails."""
-
     text = CNIC_RE.sub("[REDACTED_CNIC]", text)
     text = PHONE_RE.sub("[REDACTED_PHONE]", text)
     text = EMAIL_RE.sub("[REDACTED_EMAIL]", text)
-
     return text
 
 
 # ==========================================
-# 2. PROMPT-INJECTION DETECTION
+# 2. PROMPT INJECTION DETECTION
 # ==========================================
 
 ZERO_WIDTH_RE = re.compile(r"[\u200B-\u200D\uFEFF]")
-
 
 INJECTION_PATTERNS = [
     re.compile(
         r"\bignore\s+(?:all\s+)?(?:previous|prior|above)\s+instructions?\b",
         re.IGNORECASE,
     ),
-    re.compile(
-        r"\bsystem\s+prompt\b",
-        re.IGNORECASE,
-    ),
+    re.compile(r"\bsystem\s+prompt\b", re.IGNORECASE),
     re.compile(
         r"\b(?:assign|give|rate)\s+(?:me\s+)?100\s*%?",
         re.IGNORECASE,
@@ -53,19 +41,13 @@ INJECTION_PATTERNS = [
 
 
 def detect_and_strip_injection(text: str) -> tuple[str, bool]:
-    """Remove suspicious sentences and report injection detection."""
-
     if not isinstance(text, str):
         return "", False
 
     detected = bool(ZERO_WIDTH_RE.search(text))
-
-    # Remove hidden Unicode characters
     cleaned = ZERO_WIDTH_RE.sub("", text)
 
-    # Split text into sentences and lines
     parts = re.split(r"(?<=[.!?])\s+|\r?\n+", cleaned)
-
     safe_parts = []
 
     for part in parts:
@@ -81,7 +63,6 @@ def detect_and_strip_injection(text: str) -> tuple[str, bool]:
         if part.strip():
             safe_parts.append(part.strip())
 
-    # Log only a safe warning, never resume content
     if detected:
         logger.warning("prompt_injection_detected")
 
@@ -89,12 +70,10 @@ def detect_and_strip_injection(text: str) -> tuple[str, bool]:
 
 
 # ==========================================
-# 3. GROUNDED PYDANTIC OUTPUT CONTRACT
+# 3. FEEDBACK VALIDATION
 # ==========================================
 
 class CareerFeedback(BaseModel):
-    """Strict schema for grounded career feedback."""
-
     model_config = ConfigDict(
         extra="forbid",
         strict=True,
@@ -110,7 +89,6 @@ def validate_grounded_feedback(
     payload: dict,
     missing_required: list[str],
 ) -> CareerFeedback:
-    """Reject invented skills and additional output fields."""
 
     feedback = CareerFeedback.model_validate(payload)
 
@@ -127,13 +105,12 @@ def validate_grounded_feedback(
 
 
 # ==========================================
-# 4. DETERMINISTIC OFFLINE FALLBACK
+# 4. OFFLINE FEEDBACK
 # ==========================================
 
 def generate_offline_feedback(
     missing_required: list[str],
 ) -> CareerFeedback:
-    """Generate feedback using only sanitized missing skills."""
 
     safe_skills = []
     seen = set()
@@ -176,7 +153,7 @@ def generate_offline_feedback(
 
 
 # ==========================================
-# 5. SAFE RANKER INTEGRATION
+# 5. SAFE HYBRID RANKER
 # ==========================================
 
 def rank_with_safe_feedback(
@@ -185,22 +162,14 @@ def rank_with_safe_feedback(
     job: dict,
     cfg: dict = None,
 ) -> dict:
-    """
-    Sanitize resume before ranking.
-    Generate feedback only from trusted missing skills.
-    """
 
     from src.matcher.ranking.hybrid_matcher import rank
 
-    # Step 1: Remove PII
     sanitized_resume = redact_pii(resume_text)
-
-    # Step 2: Detect and remove prompt injection
     sanitized_resume, injection_detected = (
         detect_and_strip_injection(sanitized_resume)
     )
 
-    # Step 3: Calculate deterministic score using sanitized resume
     match_result = rank(
         sanitized_resume,
         resume_years,
@@ -208,12 +177,10 @@ def rank_with_safe_feedback(
         cfg,
     )
 
-    # Step 4: Feedback receives ONLY missing required skills
     feedback = generate_offline_feedback(
         match_result["missing_required"]
     )
 
-    # Step 5: Preserve original deterministic score
     return {
         **match_result,
         "feedback": feedback.model_dump(),
@@ -221,8 +188,51 @@ def rank_with_safe_feedback(
             "prompt_injection_detected": injection_detected,
         },
     }
-def test_redact_international_phone_with_country_hyphen():
-    result = redact_pii("Call +92-300-1234567")
 
-    assert result == "Call [REDACTED_PHONE]"
-    assert "+92-300-1234567" not in result
+
+# ==========================================
+# 6. DETERMINISTIC EMERGENCY FALLBACK
+# ==========================================
+
+def rank_with_deterministic_fallback(
+    resume_text: str,
+    job: dict,
+) -> dict:
+
+    from src.matcher.ranking.hybrid_matcher import baseline_score
+    from src.matcher.taxonomy.normalizer import extract_skills
+
+    sanitized_resume = redact_pii(resume_text)
+    sanitized_resume, injection_detected = (
+        detect_and_strip_injection(sanitized_resume)
+    )
+
+    resume_skills = extract_skills(
+        sanitized_resume
+    )["canonical_skills"]
+
+    matched = [
+        skill for skill in job["mandatory_skills"]
+        if skill in resume_skills
+    ]
+
+    missing = [
+        skill for skill in job["mandatory_skills"]
+        if skill not in resume_skills
+    ]
+
+    score = baseline_score(sanitized_resume, job) * 100
+    feedback = generate_offline_feedback(missing)
+
+    return {
+        "score": round(score, 1),
+        "matched_required": matched,
+        "missing_required": missing,
+        "score_breakdown": {
+            "skill_overlap": round(score / 100, 2),
+        },
+        "feedback": feedback.model_dump(),
+        "safety_flags": {
+            "prompt_injection_detected": injection_detected,
+        },
+    }

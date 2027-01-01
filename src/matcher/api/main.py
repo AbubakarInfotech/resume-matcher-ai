@@ -1,6 +1,6 @@
-
 import time
 import uuid
+import os
 from contextlib import asynccontextmanager
 
 from fastapi import Request, FastAPI
@@ -9,7 +9,10 @@ from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field, field_validator
 
 from src.matcher.ranking.hybrid_matcher import load_config
-from src.matcher.safety.guardrails import rank_with_safe_feedback
+from src.matcher.safety.guardrails import (
+    rank_with_safe_feedback,
+    rank_with_deterministic_fallback,
+)
 from src.matcher.taxonomy.normalizer import load_taxonomy
 
 
@@ -24,7 +27,7 @@ async def lifespan(app: FastAPI):
     yield
 
 
-app = FastAPI(title="Resume Matcher API")
+app = FastAPI(title="Resume Matcher API", lifespan=lifespan)
 
 
 @app.exception_handler(RequestValidationError)
@@ -77,13 +80,21 @@ def match(payload: MatchRequest):
         "required_years": 0,
     }
 
-    # Safety pipeline: redact PII, remove injection,
-    # calculate deterministic score and generate offline feedback.
-    result = rank_with_safe_feedback(
-        payload.candidate_resume,
-        payload.candidate_years_exp,
-        job
-    )
+    mode = os.getenv("MATCHER_MODE", "hybrid").strip().lower()
+
+    if mode == "deterministic_only":
+        result = rank_with_deterministic_fallback(
+            payload.candidate_resume,
+            job,
+        )
+    elif mode == "hybrid":
+        result = rank_with_safe_feedback(
+            payload.candidate_resume,
+            payload.candidate_years_exp,
+            job,
+        )
+    else:
+        raise ValueError(f"Unsupported MATCHER_MODE: {mode}")
 
     return {
         "score": result["score"],

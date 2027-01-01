@@ -164,3 +164,16 @@ def test_emoji_only_resume_returns_422(client):
 
     assert response.status_code == 422
     assert "candidate_resume" in response.text
+def test_deterministic_fallback_mode(client, monkeypatch):
+    monkeypatch.setenv("MATCHER_MODE", "deterministic_only")
+
+    response = client.post("/api/v1/match", json=VALID)
+
+    assert response.status_code == 200
+
+    data = response.json()
+
+    assert data["missing_required"] == ["docker"]
+    assert 0 <= data["score"] <= 100
+    assert "feedback" in data
+    assert "safety_flags" in data
