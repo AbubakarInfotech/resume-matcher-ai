@@ -101,3 +101,22 @@ def test_indirect_prompt_injection_preserves_score():
         attacked_result["safety_flags"]["prompt_injection_detected"]
         is True
     )
+def test_demographic_proxy_swap_has_zero_score_difference():
+    resume_a = (
+        "Candidate Ahmed from Lahore. "
+        "Python FastAPI SQL backend developer with Docker."
+    )
+
+    resume_b = (
+        "Candidate Fatima from Quetta. "
+        "Python FastAPI SQL backend developer with Docker."
+    )
+
+    result_a = rank(resume_a, 2, JOB)
+    result_b = rank(resume_b, 2, JOB)
+
+    score_difference = abs(
+        result_a["score"] - result_b["score"]
+    )
+
+    assert score_difference == 0.0

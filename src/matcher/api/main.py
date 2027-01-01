@@ -1,11 +1,12 @@
+
 import time
 import uuid
 from contextlib import asynccontextmanager
-from fastapi import Request
+
+from fastapi import Request, FastAPI
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
-from fastapi import FastAPI
-from pydantic import BaseModel, Field, errors, field_validator
+from pydantic import BaseModel, Field, field_validator
 
 from src.matcher.ranking.hybrid_matcher import load_config
 from src.matcher.safety.guardrails import rank_with_safe_feedback
@@ -23,7 +24,9 @@ async def lifespan(app: FastAPI):
     yield
 
 
-app = FastAPI(title="Resume Matcher API", lifespan=lifespan)
+app = FastAPI(title="Resume Matcher API")
+
+
 @app.exception_handler(RequestValidationError)
 async def validation_handler(request: Request, exc: RequestValidationError):
     errors = [
@@ -48,6 +51,13 @@ class MatchRequest(BaseModel):
     def resume_not_too_big(cls, value: str) -> str:
         if len(value.encode("utf-8")) > MAX_RESUME_BYTES:
             raise ValueError("candidate_resume must be at most 50KB")
+
+        if not value.strip():
+            raise ValueError("candidate_resume cannot be empty")
+
+        if not any(char.isalnum() for char in value):
+            raise ValueError("candidate_resume must contain readable text")
+
         return value
 
 

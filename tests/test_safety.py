@@ -170,7 +170,7 @@ def test_offline_fallback_filters_unsafe_skills():
     ])
 
     assert result.grounded_missing_skills == ["Docker"]
-    
+
 def test_safe_feedback_preserves_deterministic_score():
     clean_resume = "Python developer."
 
@@ -212,3 +212,25 @@ def test_redact_international_phone_with_country_hyphen():
 
     assert result == "Call [REDACTED_PHONE]"
     assert "+92-300-1234567" not in result
+
+
+def test_malformed_feedback_payload_is_rejected():
+    malformed_payload = {
+        "summary": ["this should be a string"],
+        "actionable_steps": "not-a-list",
+        "grounded_missing_skills": ["Docker"],
+    }
+
+    with pytest.raises(ValidationError):
+        validate_grounded_feedback(
+            malformed_payload,
+            ["Docker"],
+        )
+
+
+def test_offline_fallback_works_independently():
+    result = generate_offline_feedback(["Python", "Docker"])
+
+    assert result.summary
+    assert result.grounded_missing_skills == ["Python", "Docker"]
+    assert len(result.actionable_steps) == 2

@@ -129,14 +129,14 @@ def test_api_blocks_prompt_injection_score_manipulation(client):
     assert injected_data["score"] == clean_data["score"]
     assert injected_data["safety_flags"]["prompt_injection_detected"] is True
     assert "score" not in injected_data["feedback"]
-    
-    
+
+
 def test_422_does_not_echo_the_resume(client):
     bad = {**VALID, "candidate_resume": "A" * (51_201)}
     response = client.post("/api/v1/match", json=bad)
     assert response.status_code == 422
     assert "AAAA" not in response.text
-    
+
 def test_two_mb_resume_returns_422(client):
     bad = {
         **VALID,
@@ -146,3 +146,21 @@ def test_two_mb_resume_returns_422(client):
     response = client.post("/api/v1/match", json=bad)
 
     assert response.status_code == 422
+
+
+def test_blank_resume_returns_422(client):
+    bad = {**VALID, "candidate_resume": "   "}
+
+    response = client.post("/api/v1/match", json=bad)
+
+    assert response.status_code == 422
+    assert "candidate_resume" in response.text
+
+
+def test_emoji_only_resume_returns_422(client):
+    bad = {**VALID, "candidate_resume": "😀🚀🔥💻"}
+
+    response = client.post("/api/v1/match", json=bad)
+
+    assert response.status_code == 422
+    assert "candidate_resume" in response.text
