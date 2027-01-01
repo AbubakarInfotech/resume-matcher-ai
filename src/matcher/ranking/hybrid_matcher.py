@@ -1,3 +1,4 @@
+from functools import lru_cache
 import json
 from pathlib import Path
 from src.matcher.taxonomy.normalizer import extract_skills
@@ -6,7 +7,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 
 CONFIG_PATH = Path(__file__).resolve().parents[3] / "config" / "weights.json"
 
-
+@lru_cache(maxsize=1)
 def load_config(path: Path = CONFIG_PATH) -> dict:
     with open(path, encoding="utf-8") as f:
         return json.load(f)
