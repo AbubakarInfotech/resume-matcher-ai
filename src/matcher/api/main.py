@@ -1,4 +1,3 @@
-
 import time
 import uuid
 from contextlib import asynccontextmanager
@@ -6,7 +5,8 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from pydantic import BaseModel, Field, field_validator
 
-from src.matcher.ranking.hybrid_matcher import load_config, rank
+from src.matcher.ranking.hybrid_matcher import load_config
+from src.matcher.safety.guardrails import rank_with_safe_feedback
 from src.matcher.taxonomy.normalizer import load_taxonomy
 
 
@@ -58,7 +58,9 @@ def match(payload: MatchRequest):
         "required_years": 0,
     }
 
-    result = rank(
+    # Safety pipeline: redact PII, remove injection,
+    # calculate deterministic score and generate offline feedback.
+    result = rank_with_safe_feedback(
         payload.candidate_resume,
         payload.candidate_years_exp,
         job
@@ -68,6 +70,8 @@ def match(payload: MatchRequest):
         "score": result["score"],
         "matched_required": result["matched_required"],
         "missing_required": result["missing_required"],
+        "feedback": result["feedback"],
+        "safety_flags": result["safety_flags"],
         "model_version": MODEL_VERSION,
         "latency_ms": round(
             (time.perf_counter() - start) * 1000, 1
