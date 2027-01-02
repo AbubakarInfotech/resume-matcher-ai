@@ -1,3 +1,4 @@
+
 import logging
 import re
 
@@ -211,14 +212,20 @@ def rank_with_deterministic_fallback(
         sanitized_resume
     )["canonical_skills"]
 
+    # Case-insensitive skill matching
+    resume_skill_set = {
+        str(skill).strip().lower()
+        for skill in resume_skills
+    }
+
     matched = [
         skill for skill in job["mandatory_skills"]
-        if skill in resume_skills
+        if str(skill).strip().lower() in resume_skill_set
     ]
 
     missing = [
         skill for skill in job["mandatory_skills"]
-        if skill not in resume_skills
+        if str(skill).strip().lower() not in resume_skill_set
     ]
 
     score = baseline_score(sanitized_resume, job) * 100
